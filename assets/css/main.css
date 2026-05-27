@@ -190,11 +190,11 @@ html {
 }
 
 body {
-	background-color: #935d8c;
-	background-image: url("images/overlay.png"), -moz-linear-gradient(45deg, #e37682 15%, #5f4d93 85%);
-	background-image: url("images/overlay.png"), -webkit-linear-gradient(45deg, #e37682 15%, #5f4d93 85%);
-	background-image: url("images/overlay.png"), -ms-linear-gradient(45deg, #e37682 15%, #5f4d93 85%);
-	background-image: url("images/overlay.png"), linear-gradient(45deg, #e37682 15%, #5f4d93 85%);
+	background-color: #051937;
+	background-image: url("images/overlay.png"), -moz-linear-gradient(45deg, #a8eb12, #00bf72, #008793, #004d7a, #051937);
+	background-image: url("images/overlay.png"), -webkit-linear-gradient(45deg, #a8eb12, #00bf72, #008793, #004d7a, #051937);
+	background-image: url("images/overlay.png"), -ms-linear-gradient(45deg, #a8eb12, #00bf72, #008793, #004d7a, #051937);
+	background-image: url("images/overlay.png"), linear-gradient(45deg, #a8eb12, #00bf72, #008793, #004d7a, #051937);
 }
 
 body.is-preload *,
@@ -213,7 +213,7 @@ body.is-preload *:after {
 /* Type */
 
 body {
-	background-color: #935d8c;
+	background-color: #051937;
 	color: rgba(255, 255, 255, 0.65);
 }
 
@@ -2083,7 +2083,7 @@ input[type="reset"].primary,
 input[type="button"].primary,
 button.primary,
 .button.primary {
-	background-color: #8cc9f0;
+	background-color: #00bf72;
 	color: #ffffff !important;
 	box-shadow: none;
 }
@@ -2283,8 +2283,8 @@ input[type="password"]:focus,
 input[type="email"]:focus,
 select:focus,
 textarea:focus {
-	border-color: #8cc9f0;
-	box-shadow: 0 0 0 1px #8cc9f0;
+	border-color: #008793;
+	box-shadow: 0 0 0 1px #008793;
 }
 
 select {
@@ -2293,7 +2293,7 @@ select {
 
 select option {
 	color: #ffffff;
-	background: #935d8c;
+	background: #051937;
 }
 
 input[type="checkbox"]+label,
@@ -2311,13 +2311,13 @@ input[type="checkbox"]:checked+label:before,
 input[type="radio"]:checked+label:before {
 	background-color: #ffffff;
 	border-color: #ffffff;
-	color: #935d8c;
+	color: #051937;
 }
 
 input[type="checkbox"]:focus+label:before,
 input[type="radio"]:focus+label:before {
-	border-color: #8cc9f0;
-	box-shadow: 0 0 0 1px #8cc9f0;
+	border-color: #00bf72;
+	box-shadow: 0 0 0 1px #00bf72;
 }
 
 ::-webkit-input-placeholder {
@@ -2433,7 +2433,7 @@ input[type="radio"]:focus+label:before {
 }
 
 .icon.style5 {
-	color: #8cc9f0;
+	color: #00bf72;
 }
 
 @media screen and (max-width: 1680px) {
@@ -3033,7 +3033,7 @@ table.alt tbody tr td {
 }
 
 .statistics li.style5 {
-	background-color: #8cc9f0;
+	background-color: #00bf72;
 }
 
 .statistics li strong,
@@ -3563,7 +3563,7 @@ body.is-preload #header.alt .logo {
 #main input[type="button"].primary,
 #main button.primary,
 #main .button.primary {
-	background-color: #8cc9f0;
+	background-color: #00bf72;
 	color: #ffffff !important;
 	box-shadow: none;
 }
@@ -3610,8 +3610,8 @@ body.is-preload #header.alt .logo {
 #main input[type="email"]:focus,
 #main select:focus,
 #main textarea:focus {
-	border-color: #8cc9f0;
-	box-shadow: 0 0 0 1px #8cc9f0;
+	border-color: #00bf72;
+	box-shadow: 0 0 0 1px #00bf72;
 }
 
 #main select {
@@ -3643,8 +3643,8 @@ body.is-preload #header.alt .logo {
 
 #main input[type="checkbox"]:focus+label:before,
 #main input[type="radio"]:focus+label:before {
-	border-color: #8cc9f0;
-	box-shadow: 0 0 0 1px #8cc9f0;
+	border-color: #00bf72;
+	box-shadow: 0 0 0 1px #00bf72;
 }
 
 #main ::-webkit-input-placeholder {
@@ -3697,11 +3697,11 @@ body.is-preload #header.alt .logo {
 }
 
 #main header.major h2:after {
-	background-color: #dddddd;
-	background-image: -moz-linear-gradient(90deg, #efa8b0, #a89cc8, #8cc9f0);
-	background-image: -webkit-linear-gradient(90deg, #efa8b0, #a89cc8, #8cc9f0);
-	background-image: -ms-linear-gradient(90deg, #efa8b0, #a89cc8, #8cc9f0);
-	background-image: linear-gradient(90deg, #efa8b0, #a89cc8, #8cc9f0);
+	background-color: #00bf72;
+	background-image: -moz-linear-gradient(90deg, #a8eb12, #00bf72, #008793);
+	background-image: -webkit-linear-gradient(90deg, #a8eb12, #00bf72, #008793);
+	background-image: -ms-linear-gradient(90deg, #a8eb12, #00bf72, #008793);
+	background-image: linear-gradient(90deg, #a8eb12, #00bf72, #008793);
 }
 
 #main table tbody tr {
